@@ -4,11 +4,12 @@ import { Contact } from "@/components/Contact";
 import { Courses } from "@/components/Courses";
 import { Faq } from "@/components/Faq";
 import { Footer } from "@/components/Footer";
+import { Founder } from "@/components/Founder";
 import { Gallery } from "@/components/Gallery";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
-import { site, siteUrl, socials } from "@/content/site";
+import { founder, site, siteUrl, socials } from "@/content/site";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -28,6 +29,7 @@ const jsonLd = {
     addressRegion: "নারায়ণগঞ্জ",
     addressCountry: "BD",
   },
+  founder: { "@type": "Person", name: founder.name, jobTitle: founder.role },
   hasMap: site.map,
   sameAs: socials.map((social) => social.href),
 };
@@ -45,6 +47,7 @@ export default function Home() {
       <Header />
       <main id="main" tabIndex={-1}>
         <Hero />
+        <Founder />
         <About />
         <Courses />
         <Admission />

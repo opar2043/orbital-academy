@@ -21,6 +21,15 @@ export const site = {
     "বন্দর, নারায়ণগঞ্জের অরবিটাল একাডেমি। গুণগত শিক্ষা, অভিজ্ঞ শিক্ষক, মাল্টিমিডিয়াভিত্তিক ক্লাস এবং পড়াশোনায় প্রযুক্তি ব্যবহারের সঠিক দিকনির্দেশনা।",
 } as const;
 
+export const founder = {
+  name: "মুহাম্মদ মাসুদ ভূইঁয়া",
+  role: "প্রতিষ্ঠাতা পরিচালক",
+  organisation: "Orbital Academy & BITS",
+  location: "বন্দর, নারায়ণগঞ্জ",
+  videoId: "blHEoIThWnA",
+  videoTitle: "ভিডিও: মানসম্মত শিক্ষা ও আধুনিক দক্ষতা, আমাদের বন্দরেই",
+} as const;
+
 export const facebookPage = "https://www.facebook.com/OrbitalAcademy";
 export const facebookGroup = "https://www.facebook.com/groups/1632151681859004/";
 

@@ -20,7 +20,7 @@ reach it.
 
 ## Features
 
-- Sections: hero, about, courses, admission steps, gallery, FAQ and contact
+- Sections: hero, founder with video, about, courses, admission steps, gallery, FAQ and contact
 - Light and dark themes; light is the default and the visitor's choice is remembered
 - Call and WhatsApp buttons, with the WhatsApp message already filled in
 - Floating WhatsApp button
@@ -74,7 +74,7 @@ src/
 │   ├── opengraph-image.png   Image shown when the link is shared
 │   ├── robots.ts
 │   └── sitemap.ts
-├── assets/                   Logo and course banners
+├── assets/                   Logo, course banners, founder photo and video cover
 ├── components/               One file per section, plus shared pieces
 └── content/
     ├── site.ts               Phone numbers, address and links
@@ -89,6 +89,7 @@ Only publish details that the academy has confirmed.
 | To change | Edit |
 |---|---|
 | Phone, WhatsApp, email, address, map, social links | `src/content/site.ts` |
+| Founder's name, role, location and video | `founder` in `src/content/site.ts` |
 | Courses | `src/components/Courses.tsx` |
 | About text, class days and facilities | `src/components/About.tsx` |
 | Admission steps | `src/components/Admission.tsx` |
@@ -108,6 +109,15 @@ Both files are in `src/assets/`. Replace a file, keeping its name, to change the
 
 - `orbital-img2.jpeg` is shown in the light theme
 - `orbital-img.png` is shown in the dark theme
+
+### FAQ poster
+
+The poster beside the questions is `src/assets/activity.jpeg`.
+
+### Founder photo and video
+
+Replace `src/assets/founder.jpeg` to change the photo. For a new video, change `videoId` and
+`videoTitle` in `site.ts`, and replace the cover image `src/assets/founder-video.jpg` (16:9).
 
 ### Gallery and hero photo
 
@@ -141,7 +151,7 @@ The colours are custom properties at the top of `src/app/globals.css`.
 
 - Use `--on-brand` for text on orange. White is hard to read there at small sizes.
 - Do not add letter-spacing to Bangla text.
-- The orbit ring belongs to the hero only.
+- The orbit ring is used only in the hero and around the founder's photo.
 
 ## Deployment
 

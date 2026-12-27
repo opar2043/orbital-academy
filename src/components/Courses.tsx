@@ -26,8 +26,11 @@ const courses = [
     items: ["জাতীয় বিশ্ববিদ্যালয় ভর্তি কোচিং", "নার্সিং ভর্তি কোচিং"],
   },
   {
+    title: "ভাষা ও আধুনিক দক্ষতা",
+    items: ["আইইএলটিএস (IELTS)", "জাপানি ভাষা", "এআই (AI)"],
+  },
+  {
     title: "চাকরির ইন্টারভিউ কোচিং",
-    wide: true,
     items: [
       "বিসিএস (প্রিলিমিনারি)",
       "পিএসসি (নন ক্যাডার)",
@@ -48,7 +51,7 @@ export function Courses() {
       <div className="container">
         <h2 id="courses-title">কোর্সসমূহ</h2>
         <p className="lead">
-          স্কুল-কলেজের পড়া থেকে ভর্তি ও চাকরির প্রস্তুতি, আপনার প্রয়োজনের কোর্সটি বেছে নিন।
+          স্কুল-কলেজের পড়া থেকে ভাষা, এআই, ভর্তি ও চাকরির প্রস্তুতি, আপনার প্রয়োজনের কোর্সটি বেছে নিন।
         </p>
         {/* CSS shows the banner that matches the theme; the hidden one is not downloaded. */}
         <div className="course-banner">
@@ -57,7 +60,7 @@ export function Courses() {
         </div>
         <ul className="courses">
           {courses.map((course) => (
-            <li key={course.title} className={course.wide ? "course-wide" : undefined}>
+            <li key={course.title}>
               <h3>{course.title}</h3>
               {course.note && <p className="course-note">{course.note}</p>}
               <ul className="course-items">
